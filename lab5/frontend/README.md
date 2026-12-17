@@ -13,3 +13,13 @@
 4. component must be render as html tags
    eg <App/> <Book/>, <User/> <Product/> <ProductList/>
 5. must be closed during rendering
+
+`const [isLogin, setLogin] = useState(false);`
+
+`const [count,setCount] = useState(0)`
+
+`const[products,setProducts] = useState([])`
+
+`const[error,setError] =useState();`
+
+`const[loading,setLoading] = useState(false)`
