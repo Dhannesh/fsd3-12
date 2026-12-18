@@ -5,7 +5,6 @@ const Login19 = () => {
     const username = formData.get("uname");
     const password = formData.get("upass");
     console.log(username, password);
-
     await new Promise((resolve) => setTimeout(resolve, 2000));
   };
   return (
